@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111c27">
+    <meta name="description" content="Discover extraordinary destinations and thoughtfully designed journeys with NOMAD.">
+    <title>NOMAD — The world is yours to explore</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <a class="wordmark" href="#top" aria-label="NOMAD home">NOMAD<span class="wordmark-period">.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#discover">Discover</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="#search">Plan your trip <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="discover" aria-labelledby="hero-title">
+        <img class="hero-image" src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&amp;fit=crop&amp;w=2400&amp;q=88" alt="Whitewashed Santorini buildings above the Aegean Sea">
+        <div class="hero-shade"></div>
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span></span> Travel, thoughtfully considered</p>
+          <h1 id="hero-title">The world is<br>yours to <em>explore.</em></h1>
+          <p class="hero-intro">Discover extraordinary destinations, unforgettable experiences, and journeys designed around you.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#destinations">Explore destinations <span aria-hidden="true">↗</span></a>
+            <a class="text-link light-link" href="#experiences">Discover experiences <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <aside class="hero-note" aria-label="Featured destination">
+          <span class="note-label">A place to begin</span>
+          <span class="note-place">Oia, Santorini</span>
+          <span class="note-detail">36°27′ N &nbsp; 25°22′ E</span>
+        </aside>
+        <a class="scroll-cue" href="#search"><span class="scroll-line"></span> Scroll to wander</a>
+        <span class="hero-index">01 <span>/</span> 04</span>
+      </section>
+
+      <section class="search-section" id="search" aria-label="Find your journey">
+        <form class="trip-search" id="trip-search">
+          <label class="search-field destination-field">
+            <span class="field-label">Where to?</span>
+            <span class="field-control"><span aria-hidden="true">⌖</span><input id="destination-query" name="destination" type="search" placeholder="Choose a destination" autocomplete="off"></span>
+          </label>
+          <label class="search-field">
+            <span class="field-label">When</span>
+            <span class="field-control"><span aria-hidden="true">◷</span><input name="dates" type="text" placeholder="Add your dates" onfocus="this.type='date'" onblur="if(!this.value)this.type='text'"></span>
+          </label>
+          <label class="search-field">
+            <span class="field-label">Travelers</span>
+            <span class="field-control"><span aria-hidden="true">♧</span><select name="travelers" aria-label="Number of travelers"><option value="2">2 travelers</option><option value="1">1 traveler</option><option value="3">3 travelers</option><option value="4">4 travelers</option><option value="5">5+ travelers</option></select></span>
+          </label>
+          <label class="search-field category-field">
+            <span class="field-label">Experience</span>
+            <span class="field-control"><span aria-hidden="true">✳</span><select id="category-query" name="category"><option value="">All experiences</option><option value="coast">Coastal escapes</option><option value="culture">Culture &amp; heritage</option><option value="nature">Nature &amp; adventure</option><option value="retreat">Rest &amp; renewal</option></select></span>
+          </label>
+          <button class="search-submit" type="submit" aria-label="Search destinations">Find your trip <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="search-feedback" id="search-feedback" aria-live="polite"></p>
+      </section>
+
+      <section class="destinations section-wrap" id="destinations" aria-labelledby="destinations-title">
+        <div class="section-heading destinations-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule"></span> The NOMAD edit</p>
+            <h2 id="destinations-title">Somewhere<br><em>extraordinary.</em></h2>
+          </div>
+          <p class="section-aside">A few of the places we can’t stop thinking about. Each one, a world of its own.</p>
+        </div>
+        <div class="destination-grid" id="destination-grid">
+          <article class="destination-card destination-santorini" data-name="Santorini Greece" data-category="coast retreat">
+            <a class="destination-image-link" href="#journey" aria-label="Explore Santorini, Greece">
+              <img src="https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Blue-domed chapel and white buildings in Santorini" loading="lazy">
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="destination-meta"><span>Greece</span><span>01 — 04</span></div>
+            <h3>Santorini</h3>
+            <p>Salt air, slow afternoons, and Aegean-blue horizons.</p>
+            <a class="text-link dark-link" href="#journey" data-place="Santorini">Explore the island <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="destination-card destination-bali" data-name="Bali Indonesia" data-category="coast culture retreat">
+            <a class="destination-image-link" href="#journey" aria-label="Explore Bali, Indonesia">
+              <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="A Balinese temple surrounded by tropical greenery" loading="lazy">
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="destination-meta"><span>Indonesia</span><span>02 — 04</span></div>
+            <h3>Bali</h3>
+            <p>Find your rhythm among emerald terraces and island rituals.</p>
+            <a class="text-link dark-link" href="#journey" data-place="Bali">Explore the island <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="destination-card destination-alps" data-name="Swiss Alps Switzerland" data-category="nature retreat">
+            <a class="destination-image-link" href="#journey" aria-label="Explore the Swiss Alps, Switzerland">
+              <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Snow-covered peaks in the Swiss Alps at dusk" loading="lazy">
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="destination-meta"><span>Switzerland</span><span>03 — 04</span></div>
+            <h3>Swiss Alps</h3>
+            <p>Mountain air, fireside evenings, and trails above the clouds.</p>
+            <a class="text-link dark-link" href="#journey" data-place="Swiss Alps">Explore the mountains <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="destination-card destination-kyoto" data-name="Kyoto Japan" data-category="culture nature">
+            <a class="destination-image-link" href="#journey" aria-label="Explore Kyoto, Japan">
+              <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Traditional wooden street in Kyoto, Japan" loading="lazy">
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="destination-meta"><span>Japan</span><span>04 — 04</span></div>
+            <h3>Kyoto</h3>
+            <p>Ancient paths, quiet gardens, and beauty in every detail.</p>
+            <a class="text-link dark-link" href="#journey" data-place="Kyoto">Explore the city <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No destinations match just yet. Try another place or experience.</p>
+        <div class="destinations-foot"><span>Curated for the curious</span><a class="text-link dark-link" href="#search">Find your own somewhere <span aria-hidden="true">↗</span></a></div>
+      </section>
+
+      <section class="experiences" id="experiences" aria-labelledby="experiences-title">
+        <div class="experiences-top section-wrap">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-rule"></span> Go a little further</p>
+            <h2 id="experiences-title">Travel beyond<br>the <em>ordinary.</em></h2>
+          </div>
+          <p>Not just a place on the map. A feeling you’ll carry home.</p>
+        </div>
+        <div class="experience-grid">
+          <a class="experience-tile tile-adventure" href="#search" data-category-select="nature">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&amp;fit=crop&amp;w=1000&amp;q=82" alt="Dramatic mountain ridges beneath a clear sky" loading="lazy">
+            <span class="tile-number">01 / Find your wild</span><span class="tile-title">Adventure &amp;<br>exploration</span><span class="tile-link">Explore the unexpected <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="experience-tile tile-beach" href="#search" data-category-select="coast">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="Turquoise waves rolling onto a quiet beach" loading="lazy">
+            <span class="tile-number">02 / Exhale</span><span class="tile-title">Beach<br>escapes</span><span class="tile-link">Follow the tide <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="experience-tile tile-culture" href="#search" data-category-select="culture">
+            <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="A traditional Japanese pagoda framed by cherry blossoms" loading="lazy">
+            <span class="tile-number">03 / See it differently</span><span class="tile-title">Cultural<br>journeys</span><span class="tile-link">Meet another world <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="experience-tile tile-retreat" href="#search" data-category-select="retreat">
+            <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="A secluded pool surrounded by palms at a tropical retreat" loading="lazy">
+            <span class="tile-number">04 / Make room to breathe</span><span class="tile-title">Luxury<br>retreats</span><span class="tile-link">Take the long way round <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="why section-wrap" id="about" aria-labelledby="why-title">
+        <div class="why-intro">
+          <p class="eyebrow"><span class="eyebrow-rule"></span> A better way to go</p>
+          <h2 id="why-title">Made for the<br><em>way you wander.</em></h2>
+          <p>Good travel changes the way you see the world. We’re here to make getting there feel just as considered.</p>
+          <a class="text-link dark-link" href="#journey">A little about us <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="why-list">
+          <article class="why-item"><span class="why-icon" aria-hidden="true">✳</span><div><h3>Places with a point of view</h3><p>Thoughtfully chosen stays and destinations that reward a curious spirit.</p></div><span class="why-index">01</span></article>
+          <article class="why-item"><span class="why-icon" aria-hidden="true">⌁</span><div><h3>Personal, by design</h3><p>Your kind of trip, shaped around the little things that make it yours.</p></div><span class="why-index">02</span></article>
+          <article class="why-item"><span class="why-icon" aria-hidden="true">◌</span><div><h3>People who know the way</h3><p>Local knowledge and thoughtful planning, from first idea to final day.</p></div><span class="why-index">03</span></article>
+          <article class="why-item"><span class="why-icon" aria-hidden="true">↗</span><div><h3>Here when it matters</h3><p>Real people, thoughtful support, and a little more peace of mind.</p></div><span class="why-index">04</span></article>
+        </div>
+      </section>
+
+      <section class="journey-banner" id="journey" aria-labelledby="journey-title">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=2200&amp;q=86" alt="A quiet alpine lake reflecting a mountain range at sunrise" loading="lazy">
+        <div class="banner-overlay"></div>
+        <div class="banner-copy">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-rule"></span> The best stories start somewhere</p>
+          <h2 id="journey-title">Some places stay<br>with you <em>forever.</em></h2>
+          <a class="button button-light" href="#search">Start your journey <span aria-hidden="true">↗</span></a>
+        </div>
+        <span class="banner-caption">Lake somewhere, Switzerland &nbsp; · &nbsp; 46°48′ N</span>
+      </section>
+
+      <section class="testimonials section-wrap" aria-labelledby="testimonial-title">
+        <div class="testimonial-heading">
+          <p class="eyebrow"><span class="eyebrow-rule"></span> Notes from the road</p>
+          <h2 id="testimonial-title">The best part<br>is <em>what you bring back.</em></h2>
+        </div>
+        <div class="quote-layout">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <blockquote>
+            <p>Every detail felt like it had been chosen just for us. We came home with a camera roll full of Kyoto — and a feeling we’re still trying to put into words.</p>
+            <footer><span class="reviewer-name">Olivia &amp; James</span><span>Kyoto, Japan &nbsp; · &nbsp; October 2025</span></footer>
+          </blockquote>
+          <div class="quote-count"><span>01</span><i></i><span>01</span></div>
+        </div>
+        <div class="testimonial-dots" aria-label="Featured customer testimonial"><span class="dot-active"></span></div>
+      </section>
+
+      <section class="newsletter" id="newsletter" aria-labelledby="newsletter-title">
+        <div class="newsletter-inner">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-rule"></span> A postcard, now and then</p>
+          <h2 id="newsletter-title">Get inspired for your<br>next <em>adventure.</em></h2>
+          <p>Thoughtful travel notes, faraway places, and ideas worth keeping. No noise, just a little wanderlust.</p>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <label class="visually-hidden" for="newsletter-email">Your email address</label>
+            <input id="newsletter-email" name="email" type="email" placeholder="Your email address" autocomplete="email" required aria-describedby="newsletter-feedback">
+            <button type="submit">Count me in <span aria-hidden="true">↗</span></button>
+          </form>
+          <p class="newsletter-feedback" id="newsletter-feedback" aria-live="polite"></p>
+          <span class="newsletter-aside">A good thing, delivered occasionally.</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="wordmark footer-wordmark" href="#top">NOMAD<span class="wordmark-period">.</span></a>
+          <p>For the places that move you.<br>And the journeys that stay.</p>
+          <a class="footer-email" href="mailto:hello@nomadjourneys.example">hello@nomadjourneys.example</a>
+        </div>
+        <div class="footer-column"><span class="footer-label">Find your way</span><a href="#destinations">Destinations</a><a href="#experiences">Experiences</a><a href="#about">Our approach</a></div>
+        <div class="footer-column"><span class="footer-label">Get in touch</span><a href="#search">Plan your trip</a><a href="tel:+18005550184">+1 (800) 555-0184</a><span>Mon–Fri, 9am–6pm EST</span></div>
+        <div class="footer-column"><span class="footer-label">Follow along</span><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://www.pinterest.com/" target="_blank" rel="noreferrer">Pinterest ↗</a><a href="https://www.facebook.com/" target="_blank" rel="noreferrer">Facebook ↗</a></div>
+      </div>
+      <section class="footer-disclaimer" aria-labelledby="portfolio-disclaimer-title">
+        <h2 id="portfolio-disclaimer-title">Portfolio Demo Project</h2>
+        <p>NOMAD is a fictional travel brand created as a demonstration project for my web development portfolio. This website is designed to showcase UI/UX design and frontend development skills. All destinations, content, and interactions are for demonstration purposes only. No actual travel bookings or reservations are available.</p>
+      </section>
+      <div class="footer-bottom"><span>© 2026 NOMAD Travel Co. All journeys welcome.</span><a href="#top">Back to the beginning ↑</a><span>Made for the long way round.</span></div>
+    </footer>
+  </body>
+</html>
